@@ -8,6 +8,8 @@ This portfolio project demonstrates how a support request can be received from a
 
 ## Demo
 
+Narrated walkthrough (AI voice): [English](demo/walkthrough-en.mp4) | [Français, voix IA](demo/walkthrough-fr.mp4)
+
 ![Customer support automation demo](demo/customer-support-demo-redacted.gif)
 
 The demo shows a webhook request sent from Hoppscotch, the n8n workflow execution path, and the JSON response returned by the automation. The live webhook URL is hidden for privacy.
